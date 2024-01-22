@@ -1,4 +1,4 @@
-## Music Soulmate
+# 🎵 Music Soulmate
 음악 취향을 기반으로 하는 SNS 서비스입니다.
 
 ## ⚙️ 사용 기술
